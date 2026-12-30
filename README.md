@@ -2,6 +2,11 @@
 
 网页已经显示付费，Claude Code 却提示余额不足？**先查终端正在使用哪份凭据。** 给网页账号再续一个月，可能完全改变不了终端的账单。
 
+| 按问题找文章 | 读完能做什么 |
+| --- | --- |
+| [选购 · Pro、Max 和 Ultra 的交付条件怎样核对？](./claude-purchase-checklist.md) | 按未受理、未开通、中途失效、账号限制四种结果逐项确认。 |
+| [排查 · Claude Code 多出一笔费用，怎样对账？](./claude-code-billing.md) | 拿一张虚构账单练习分开计算订阅费、充值与 API 实际消耗。 |
+
 [比较套餐](#plans) · [估算升级成本](#cost) · [排查 Claude Code](#code) · [核对商户条款](#order) · [到账验收](#check)
 
 > MuyuGPT Labs 由第三方会员服务商 MuyuGPT 维护。我们会从自营订单获得收入，与 Anthropic 无官方隶属关系。
@@ -65,3 +70,9 @@
 > 我于〔日期和时区〕购买〔商品名称〕。订单显示〔状态〕，Claude 当前显示〔档位〕。已核对登录身份及订阅页。请确认交付对象和服务期。如未完成，请说明退款申请人及实际退回金额的计算方式。
 
 请勿公开订单截图、验证码、登录凭据或个人资料。
+
+---
+
+[返回 MuyuGPT Labs 四款产品目录](https://github.com/MuyuGPT-Labs) · [反馈文档错误](https://github.com/MuyuGPT-Labs/claude-subscription-guide/issues)
+
+核对日期 2026-12-30。套餐、适用地区及计费规则会变动，请以原服务商最新说明和本人账号显示为准。
